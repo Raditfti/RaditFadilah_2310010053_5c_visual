@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>800</width>
+    <height>600</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Mood Tracker</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QVBoxLayout" name="verticalLayout">
+    <item>
+     <widget class="QLabel" name="labelTitle">
+      <property name="text">
+       <string>Mood Tracker</string>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignCenter</set>
+      </property>
+     </widget>
+    </item>
+    <item>
+     <widget class="QCalendarWidget" name="calendarWidget"/>
+    </item>
+    <item>
+     <widget class="QComboBox" name="comboMood">
+      <item><property name="text"><string>Senang</string></property></item>
+      <item><property name="text"><string>Sedih</string></property></item>
+      <item><property name="text"><string>Stres</string></property></item>
+      <item><property name="text"><string>Tenang</string></property></item>
+      <item><property name="text"><string>Marah</string></property></item>
+     </widget>
+    </item>
+    <item>
+     <widget class="QTextEdit" name="textNote">
+      <property name="placeholderText">
+       <string>Tulis catatan harian kamu di sini...</string>
+      </property>
+     </widget>
+    </item>
+    <item>
+     <widget class="QPushButton" name="btnSave">
+      <property name="text">
+       <string>Simpan Mood</string>
+      </property>
+     </widget>
+    </item>
+    <item>
+     <widget class="QTableWidget" name="tableHistory">
+      <column>
+       <property name="text">
+        <string>Tanggal</string>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>Mood</string>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>Catatan</string>
+       </property>
+      </column>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
